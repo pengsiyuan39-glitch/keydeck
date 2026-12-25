@@ -5,15 +5,16 @@
 > 本仓库只发布**官方安装包与使用说明**，不包含源代码（KeyDeck 为闭源软件）。
 > 官网：<https://keydeck.app.workbuddy.host/?sharecode=V2AXM7QD2C>
 
-## 下载 v1.0.0
+## 下载 v1.1.0
 
-到 [Releases](https://github.com/pengsiyuan39-glitch/keydeck/releases/tag/v1.0.0) 下载：
+到 [Releases](https://github.com/pengsiyuan39-glitch/keydeck/releases/tag/v1.1.0) 下载：
 
 | 平台 | 文件 | 大小 | SHA-256 |
 | --- | --- | --- | --- |
-| Windows 10 / 11（64 位） | `KeyDeck-Setup-1.0.0.exe` | 73.5 MB（77,068,014 字节） | `e6d829bf1e28ea20727a40568f54525962875b8e9084f8d88a41d53e13d4a2d5` |
-| macOS 11+（Apple 芯片 + Intel 通用） | `KeyDeck-1.0.0-macOS-universal.dmg` | 80.4 MB（84,299,904 字节） | `2bec46f0822fe02bceee7538b42093c36956d9fd1b80461ff738d705efc55c2a` |
+| Windows 10 / 11（64 位） | `KeyDeck-Setup-1.1.0.exe` | 73.8 MB（77,372,638 字节） | `88e7279f39f89e11f9f3892541be4545d721423c78d389978afaa621a38aaf0d` |
+| macOS 11+（Apple 芯片 + Intel 通用） | `KeyDeck-1.1.0-macOS-universal.dmg` | 80.5 MB（84,394,355 字节） | `91a295f1ec268a55707de5697c7208b123fc0aa322d488842fd4fb2fb427259e` |
 
+- 从 v1.1.0 起支持应用内自动更新：启动后自动检查新版本，弹窗展示更新说明，一键下载、校验 SHA-256 并覆盖安装；也可在托盘菜单点「检查更新…」。
 - 每个安装包都配有同名 `.sha256` 文件。校验：Windows `certutil -hashfile 文件名 SHA256`；macOS `shasum -a 256 文件名`。
 - macOS 另有 `.zip` 备用包（70.9 MB）。
 - **首次打开提示**：Windows 是未买代码签名的安装包，SmartScreen 可能出现「未知发布者」，点「更多信息 → 仍要运行」；macOS 未做 Apple 公证，首次打开请**右键 →「打开」**，或直接运行 DMG 里的「安装 KeyDeck.command」。
