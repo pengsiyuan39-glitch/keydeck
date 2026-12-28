@@ -5,15 +5,16 @@
 > 本仓库只发布**官方安装包与使用说明**，不包含源代码（KeyDeck 为闭源软件）。
 > 官网：<https://keydeck.app.workbuddy.host/?sharecode=V2AXM7QD2C>
 
-## 下载 v1.1.2（国内直连，无需代理）
+## 下载 v1.1.3（国内直连，无需代理）
 
 | 平台 | 文件 | 大小 | 下载 | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Windows 10 / 11（64 位） | `KeyDeck-Setup-1.1.2.exe` | 73.8 MB（77,375,462 字节） | [腾讯云 COS 直链](https://keydeck-d1-1581522688.cos.ap-guangzhou.myqcloud.com/KeyDeck-Setup-1.1.2.exe) | `daf78392afb720c6488304b79624088ee2d46be2a62906127b094cd98514fcc9` |
-| macOS 11+（Apple 芯片 + Intel 通用） | `KeyDeck-1.1.2-macOS-universal.dmg` | 80.5 MB（84,395,247 字节） | [腾讯云 COS 直链](https://keydeck-d1-1581522688.cos.ap-guangzhou.myqcloud.com/KeyDeck-1.1.2-macOS-universal.dmg) | `c40b41d2543e78fc31b43a2b7bde880a4f6122d1fc8d33f869239e2ea4301b0d` |
+| Windows 10 / 11（64 位） | `KeyDeck-Setup-1.1.3.exe` | 73.8 MB（77,382,498 字节） | [腾讯云 COS 直链](https://keydeck-d1-1581522688.cos.ap-guangzhou.myqcloud.com/KeyDeck-Setup-1.1.3.exe) | `caf802d9796b829c58a3ddbc90f5fb1f7c8b74017ec522df8245f2988bd2c0cd` |
+| macOS 11+（Apple 芯片 + Intel 通用） | `KeyDeck-1.1.3-macOS-universal.dmg` | 80.6 MB（84,497,735 字节） | [腾讯云 COS 直链](https://keydeck-d1-1581522688.cos.ap-guangzhou.myqcloud.com/KeyDeck-1.1.3-macOS-universal.dmg) | `e30b25dc1d16fa79f42916230e08be2b2c37003abfe87cb3d7b5064fe1496d09` |
 
-- **国内直连**：官网首页与 `update.json` 里的安装包地址均指向腾讯云 COS（广州）直链，不用开 VPN；海外备用下载在 [Releases](https://github.com/pengsiyuan39-glitch/keydeck/releases/tag/v1.1.2)。
+- **国内直连**：官网首页与 `update.json` 里的安装包地址均指向腾讯云 COS（广州）直链，不用开 VPN；海外备用下载在 [Releases](https://github.com/pengsiyuan39-glitch/keydeck/releases/tag/v1.1.3)。
 - **更新检查走官网**：应用内检查更新优先读取官网 `update.json`（<https://keydeck.app.workbuddy.host/?sharecode=V2AXM7QD2C>，国内可直连），GitHub Release 只作备用源；自动更新的安装包下载地址也由该文件配置，后续切换镜像只改这一个文件。
+- v1.1.3 修复：蓝牙小键盘自动休眠/重连后换层失灵、一直停在默认层（只能重启软件）的问题——现在会自动清理残留按键状态，并在主窗口/托盘新增「刷新连接」一键恢复。
 - v1.1.1 修复：旧版程序文件被占用（如输入法/旧进程加载了运行库 DLL）时安装器报 Permission denied 中断的问题。
 - 从 v1.1.0 起支持应用内自动更新：启动后自动检查新版本，弹窗展示更新说明，一键下载、校验 SHA-256 并覆盖安装；也可在托盘菜单点「检查更新…」。
 - 每个安装包都配有同名 `.sha256` 文件。校验：Windows `certutil -hashfile 文件名 SHA256`；macOS `shasum -a 256 文件名`。
