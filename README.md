@@ -5,16 +5,16 @@
 > 本仓库只发布**官方安装包与使用说明**，不包含源代码（KeyDeck 为闭源软件）。
 > 官网：<https://keydeck.app.workbuddy.host/?sharecode=V2AXM7QD2C>
 
-## 下载 v1.1.3（国内直连，无需代理）
+## 下载 v1.1.4（国内直连，无需代理）
 
 | 平台 | 文件 | 大小 | 下载 | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Windows 10 / 11（64 位） | `KeyDeck-Setup-1.1.3.exe` | 73.8 MB（77,382,498 字节） | [腾讯云 COS 直链](https://keydeck-d1-1581522688.cos.ap-guangzhou.myqcloud.com/KeyDeck-Setup-1.1.3.exe) | `caf802d9796b829c58a3ddbc90f5fb1f7c8b74017ec522df8245f2988bd2c0cd` |
-| macOS 11+（Apple 芯片 + Intel 通用） | `KeyDeck-1.1.3-macOS-universal.dmg` | 80.6 MB（84,497,735 字节） | [腾讯云 COS 直链](https://keydeck-d1-1581522688.cos.ap-guangzhou.myqcloud.com/KeyDeck-1.1.3-macOS-universal.dmg) | `e30b25dc1d16fa79f42916230e08be2b2c37003abfe87cb3d7b5064fe1496d09` |
+| Windows 10 / 11（64 位） | `KeyDeck-Setup-1.1.4.exe` | 73.8 MB（77,386,365 字节） | [腾讯云 COS 直链](https://keydeck-d1-1581522688.cos.ap-guangzhou.myqcloud.com/KeyDeck-Setup-1.1.4.exe) | `36d3256ede83af2c9ad36e6219ff71f8e5dbd7c368b185e6863c46548740d5c0` |
+| macOS 11+（Apple 芯片 + Intel 通用） | `KeyDeck-1.1.4-macOS-universal.dmg` | 80.6 MB（84,496,251 字节） | [腾讯云 COS 直链](https://keydeck-d1-1581522688.cos.ap-guangzhou.myqcloud.com/KeyDeck-1.1.4-macOS-universal.dmg) | `4417413839781c721e55b43a1b057633ffe6d06aad2b19366051ef670005c183` |
 
-- **国内直连**：官网首页与 `update.json` 里的安装包地址均指向腾讯云 COS（广州）直链，不用开 VPN；海外备用下载在 [Releases](https://github.com/pengsiyuan39-glitch/keydeck/releases/tag/v1.1.3)。
+- **国内直连**：官网首页与 `update.json` 里的安装包地址均指向腾讯云 COS（广州）直链，不用开 VPN；海外备用下载在 [Releases](https://github.com/pengsiyuan39-glitch/keydeck/releases/tag/v1.1.4)。
 - **更新检查走官网**：应用内检查更新优先读取官网 `update.json`（<https://keydeck.app.workbuddy.host/?sharecode=V2AXM7QD2C>，国内可直连），GitHub Release 只作备用源；自动更新的安装包下载地址也由该文件配置，后续切换镜像只改这一个文件。
-- v1.1.3 修复：蓝牙小键盘自动休眠/重连后换层失灵、一直停在默认层（只能重启软件）的问题——现在会自动清理残留按键状态，并在主窗口/托盘新增「刷新连接」一键恢复。
+- v1.1.4 修复：蓝牙小键盘休眠/重连后换层失效（方向键与右红 F1 无反应、只有语音能用）——修掉了 1.1.3「刷新连接」后新监听收不到按键的问题，并新增每 2.5 秒一次的监听存活自检（监听被系统卸载会自动重装），无需重启软件；1.1.3 的自动自愈与「刷新连接」保留。
 - v1.1.1 修复：旧版程序文件被占用（如输入法/旧进程加载了运行库 DLL）时安装器报 Permission denied 中断的问题。
 - 从 v1.1.0 起支持应用内自动更新：启动后自动检查新版本，弹窗展示更新说明，一键下载、校验 SHA-256 并覆盖安装；也可在托盘菜单点「检查更新…」。
 - 每个安装包都配有同名 `.sha256` 文件。校验：Windows `certutil -hashfile 文件名 SHA256`；macOS `shasum -a 256 文件名`。
